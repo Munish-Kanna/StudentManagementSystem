@@ -62,6 +62,6 @@ public class Student { // 1st class declaration - Blueprint to store "Student Da
     // terminal la student details ah clean print panna indha format ah use pandrom illena student@12345 nu some memory address oda print aagum
     @Override
     public String toString() {
-        return ("ID: " + id + " | Name: " + name + " | Age: " + age + " | Course:" + course);
+        return ("ID: " + id + " | Name: " + name + " | Age: " + age + " | Course: " + course);
     }
 }

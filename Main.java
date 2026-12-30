@@ -15,7 +15,8 @@ public class Main {
             System.out.println("2. Update Student");
             System.out.println("3. Delete Student");
             System.out.println("4. View Students");
-            System.out.println("5. Exit");
+            System.out.println("5. Search Students");
+            System.out.println("6. Exit");
             System.out.println("Need Input From Your Side - Enter your choice:");
             int choice = sc.nextInt();
 
@@ -69,12 +70,21 @@ public class Main {
 
                     manager.deleteStudent(deleteId);
                     break;
+
                 case 4:
                     // View Students
                     manager.viewStudents();
                     break;
 
                 case 5:
+                    // Search Students
+                    System.out.println("Enter Student ID to Search");
+                    int searchId = sc.nextInt();
+
+                    manager.searchStudent(searchId);
+                    break;
+
+                case 6:
                     // Exit
                     System.out.println("Thank you for using MK Project 01!");
                     sc.close();
@@ -82,7 +92,7 @@ public class Main {
 
                 default:
                     // Invalid choice
-                    System.out.println("Invalid choice! Please enter a number between 1 and 5.");
+                    System.out.println("Invalid choice! Please enter a number between 1 and 6.");
                     break;
             }
             try {

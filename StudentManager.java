@@ -97,4 +97,17 @@ public class StudentManager {
         }
     }
 
+    public void searchStudent(int id) {
+
+        for (int i = 0; i < studentList.size(); i++) {
+            if (studentList.get(i).getId() == id) {
+                System.out.println("Student found!");
+                System.out.println(studentList.get(i));
+                return;
+            }
+        }
+
+        System.out.println("Student not found!");
+    }
+
 }

@@ -1,0 +1,6 @@
+
+# Compiled Java files
+*.class
+
+# Student data file
+students.txt
